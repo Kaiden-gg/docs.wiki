@@ -24,6 +24,10 @@ On this guide, you will find a list of all known shortcodes, if they are paired 
 ### General
 
 #### Element
+Quite generic element shortcode, used to create HTML tags. 
+It's quite flexible and can be used in many ways, but it's also quite difficult to use effectively.
+Use it if you know what you're doing!
+
 ```markdown
 {%- element "tag" "cssClasses" -%}
 Some markdown here
@@ -40,13 +44,15 @@ Example:
 
 ```markdown
 {%- element "div" "container-fluid py-0 px-3 mx-auto" -%}
-    {%- element "div" "section-title" -%}
-        {%- element "h2" "fw-light text-lg-start mt-4 mb-0" -%}About Tribe Nine{%- endelement -%}
+    {%- element "div" "bg-secondary" -%}
+        {%- element "h2" "fw-light text-lg-start mt-4 mb-0" -%}Test h2{%- endelement -%}
     {%- endelement -%}
-    some markdown text
+    Some markdown text
 {%- endelement -%}
 ```
 
+Result:
+[[/images/shortcodes/element.png]]
 
 
 ### Game specific
