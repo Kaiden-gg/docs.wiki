@@ -53,9 +53,8 @@ Example:
 
 Result:
 
-<img src="images/shortcodes/element.png" width="200px">
+<img src="images/shortcodes/element.png" width="300px">
 
-[[/images/shortcodes/element.png]]
 
 
 ### Game specific
