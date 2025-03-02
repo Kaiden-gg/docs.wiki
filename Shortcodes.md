@@ -53,6 +53,8 @@ Example:
 
 Result:
 
+<img src="images/shortcodes/element.png" width="200px">
+
 [[/images/shortcodes/element.png]]
 
 
