@@ -50,9 +50,9 @@ In particular:
 
 `author` Your name. it should be in kaiden's format, so if you don't know it, ask to the staff!
 
-`showHeading` Either `true` or `false`. It should be always true with few exceptions (for example the guide have it's own particular header) ([see image](./img/heading.png))
+`showHeading` Either `true` or `false`. It should be always true with few exceptions (for example the guide have it's own particular header) ([see image](images/heading.png))
 
-`eleventyNavigation` Main tag to configure to properly see the breadcrumb in the webpage ([see image](./images/heading.png)). The tab (teo whitespaces) you find on the next properties SHOULD remain, of the webpage could have problems to render.
+`eleventyNavigation` Main tag to configure to properly see the breadcrumb in the webpage ([see image](images/heading.png)). The tab (teo whitespaces) you find on the next properties SHOULD remain, of the webpage could have problems to render.
 
 `eleventyNavigation.key` Your own UNIQUE identified. Uses a prefix related to the `parent` property, an it will contain the name of the guide in slug format (ex: t9-guides-my-guide-name)
 
