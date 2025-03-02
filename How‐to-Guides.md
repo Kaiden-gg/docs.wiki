@@ -1,9 +1,3 @@
-# How to write a guide
-
-## Dictionary
-
-[Find the dictionary here](Dictionary)
-
 ## Intro
 
 In order to write a guide in the [guide section](https://www.kaiden.gg/tribe-nine/guides/) of Kaiden.gg, you'll need to create:
