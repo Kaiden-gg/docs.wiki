@@ -2,7 +2,7 @@
 
 ## Dictionary
 
-[Find the dictionary here](./dictionary.md)
+[Find the dictionary here](Dictionary)
 
 ## Intro
 
