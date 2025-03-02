@@ -6,8 +6,11 @@ Shortcodes are written in the following format:
 {%- shortcode_name "param1" "param2" -%}
 ```
 
+## List of known shortcodes
+
+### General
 
 
-List of known shortcodes by game:
+### Game specific
 
-### Tribe Nine
+#### Tribe Nine
