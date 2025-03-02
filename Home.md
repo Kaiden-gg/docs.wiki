@@ -2,8 +2,10 @@ Welcome to the Kaiden.gg docs wiki!
 
 ## Before starting
 
-[Find the dictionary here](Dictionary)
+[Read the dictionary](Dictionary)
+
+[List of all shortcodes](Shortcodes)
 
 ## Guides
 
-[Find how to create a guide here](How‐to-Guides)
+[How to create a guide](How‐to-Guides)
