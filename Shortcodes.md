@@ -52,6 +52,7 @@ Example:
 ```
 
 Result:
+
 [[/images/shortcodes/element.png]]
 
 
