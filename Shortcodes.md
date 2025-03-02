@@ -29,14 +29,23 @@ On this guide, you will find a list of all known shortcodes, if they are paired 
 Some markdown here
 {%- endelement -%}
 ```
+**Paired**: Yes
 
+| property   | description                                                                    |
+|------------|--------------------------------------------------------------------------------|
+| element    | create an HTML tag (ex: div, p, span)                                          |
+| cssClasses | associate a single or list of [Bootstrap 5](https://bootstrapshuffle.com/classes) or custom css classes to the element |
 
-| property   | description                                                                  |
-|------------|------------------------------------------------------------------------------|
-| element    | create an HTML tag (ex: div, p, span)                                        |
-| cssClasses | associate a single or list of Bootstrap or custom css classes to the element |
+Example:
 
-
+```markdown
+{%- element "div" "container-fluid py-0 px-3 mx-auto" -%}
+    {%- element "div" "section-title" -%}
+        {%- element "h2" "fw-light text-lg-start mt-4 mb-0" -%}About Tribe Nine{%- endelement -%}
+    {%- endelement -%}
+    some markdown text
+{%- endelement -%}
+```
 
 
 
