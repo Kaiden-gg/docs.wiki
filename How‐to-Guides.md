@@ -52,10 +52,28 @@ In particular:
 
 `eleventyNavigation.parent` Guide index identifier for the related game. If unsure, ask the staff
 
-`eleventyNavigation.url` URL of thebreadcrumb. SHOULD be: `/{game-name}/guides/{guide-name}`
+`eleventyNavigation.url` URL of the breadcrumb. SHOULD be: `/{game-name}/guides/{guide-name}`
 
 `eleventyNavigation.title` Title of the breadcrumb. Really short (ex: `My Guide`)
 
 `---` End delimiter of the front matter
 
 ### Body
+
+The body is the main part of the guide. Here you can write all the text you want, using markdown syntax. You can find a complete guide [here](https://www.markdownguide.org/basic-syntax/).
+
+You can also add images, videos, links, and also use HTML code if you need to (for styling mainly).
+
+Another important feature are the shortcodes. You can use them to add some particular elements to the guide. You can find a complete list of shortcodes [here](Shortcodes).
+
+You can find a complete example of a guide [here](https://www.kaiden.gg/tribe-nine/guides/reroll-guide/) and the related markdown used [here](examples/reroll-guide.md).
+
+## Assets
+
+When choosing the assets for your guide, you should follow these rules:
+
+* **Images**: Use the best quality images you can find. The images should be in `.webp` format. If you can't find a `.webp` image, you can use a `.png` or `.jpg` image.
+* Don's use very small images. If you need an icon, ask for it to the staff, we'll provide you them. 
+* The images should be named in a slug format (ex: `my-image-name.webp`) and should be placed in the `assets/{guide-name}` folder.
+* **Videos**: If you need to add a video, you can use the `videoloop` shortcode. You can find more information about it [here](Shortcodes).
+* 
