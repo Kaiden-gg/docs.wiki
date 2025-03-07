@@ -66,7 +66,7 @@ You can also add images, videos, links, and also use HTML code if you need to (f
 
 Another important feature are the shortcodes. You can use them to add some particular elements to the guide. You can find a complete list of shortcodes [here](Shortcodes).
 
-You can find a complete example of a guide [here](https://www.kaiden.gg/tribe-nine/guides/reroll-guide/) and the related markdown used [here](examples/reroll-guide.md).
+You can find a complete example of a guide [here](https://www.kaiden.gg/tribe-nine/guides/reroll-guide/) and the related markdown used [here](examples/reroll-guide.md.txt).
 
 ## Assets
 
