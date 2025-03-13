@@ -43,7 +43,7 @@ Some markdown here
 Example:
 
 ```markdown
-{%- element "div" "container-fluid py-0 px-3 mx-auto" -%}
+{%- element "div" "container-fluid py-0 px-0 px-lg-1 mx-auto" -%}
     {%- element "div" "bg-secondary" -%}
         {%- element "h2" "fw-light text-lg-start mt-4 mb-0" -%}Test h2{%- endelement -%}
     {%- endelement -%}
