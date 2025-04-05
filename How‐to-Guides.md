@@ -23,7 +23,7 @@ showHeading: true
 eleventyNavigation:
   key: t9-guides-reroll
   parent: t9-guides
-  url: /tribe-nine/guide/reroll-guide/
+  url: /tribe-nine/guides/reroll-guide/
   title: Reroll Guide
 ---
 ```
